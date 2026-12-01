@@ -22,4 +22,3 @@ reports/*.html
 # os / ide
 .DS_Store
 .idea/
-.vscode/

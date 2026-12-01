@@ -80,7 +80,16 @@ async def main() -> None:
     print(result.final_output)
     usage = result.context_wrapper.usage
     print("\n=== usage ===")
-    print(json.dumps({"requests": usage.requests, "input": usage.input_tokens, "output": usage.output_tokens}, ensure_ascii=False))
+    print(
+        json.dumps(
+            {
+                "requests": usage.requests,
+                "input": usage.input_tokens,
+                "output": usage.output_tokens,
+            },
+            ensure_ascii=False,
+        )
+    )
 
 
 if __name__ == "__main__":

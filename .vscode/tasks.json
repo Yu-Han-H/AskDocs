@@ -1,0 +1,56 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "uv: sync",
+      "type": "shell",
+      "command": "uv sync",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "infra: up (redis + postgres)",
+      "type": "shell",
+      "command": "docker compose up -d",
+      "problemMatcher": []
+    },
+    {
+      "label": "infra: down",
+      "type": "shell",
+      "command": "docker compose down",
+      "problemMatcher": []
+    },
+    {
+      "label": "run: demo",
+      "type": "shell",
+      "command": "uv run python -m askdocs.demo",
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "run: api",
+      "type": "shell",
+      "command": "uv run uvicorn askdocs.api:app --reload --port 8000",
+      "problemMatcher": []
+    },
+    {
+      "label": "test: pytest",
+      "type": "shell",
+      "command": "uv run pytest -q",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "lint: ruff",
+      "type": "shell",
+      "command": "uv run ruff check .",
+      "problemMatcher": []
+    },
+    {
+      "label": "format: ruff",
+      "type": "shell",
+      "command": "uv run ruff format .",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "folders": [
+    { "name": "AskDocs 代码", "path": "." },
+    { "name": "规划与文档", "path": "C:/Users/RAIN/Desktop/course" }
+  ],
+  "settings": {
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "explorer.compactFolders": false
+  }
+}
