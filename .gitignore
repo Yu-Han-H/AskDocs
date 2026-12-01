@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.local
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# data & artifacts
+data/raw/
+data/index/
+*.db
+*.sqlite
+reports/*.json
+reports/*.html
+
+# os / ide
+.DS_Store
+.idea/
+.vscode/
